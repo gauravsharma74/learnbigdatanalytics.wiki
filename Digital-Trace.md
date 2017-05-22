@@ -1,0 +1,1 @@
+This digital trace is made up of all the data that is captured when we use digital technology.
