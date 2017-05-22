@@ -1,1 +1,2 @@
-Volume is scale of data. per day we create 2.5 quintillion bytes of data, equal to 10 mn blu ray dvds. 7 bn people worldwide.
+* Volume is scale of data. per day we create 2.5 quintillion bytes of data, equal to 10 mn blu ray dvds. 7 bn people worldwide.
+* Volume is the amount of data generated. For example, exabytes, zettabytes, yottabytes, etc.. Drivers of volume are the increase in data sources, higher resolution sensors and scalable infrastructure.
