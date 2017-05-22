@@ -1,8 +1,7 @@
 * 5 Vs - volume, variety, veracity, velocity, value
 * Bernard Marr - everything we do nowadays is leaving a digital trace 
 
-* Velocity is speed of data. per minute 400 hrs uploaded to youtube, 2430K likes on instagram, 972K Tinder swipes
-* Volume is scale of data. per day we create 2.5 quintillion bytes of data, equal to 10 mn blu ray dvds. 7 bn people worldwide. 
+* 
 * Variety is diversity of data. text, pictures and film, sound, health data, IOT devices
 * Veracity is certainty of data. 80% of data is unstructured. data must be categorized, analyzed and visualized
 
