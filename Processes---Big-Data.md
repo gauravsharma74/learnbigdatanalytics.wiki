@@ -1,2 +1,6 @@
-* integration, * analysis, * visualization,
-* optimization, * security, and * governance.
+* integration
+* analysis
+* visualization
+* optimization
+* security
+* governance
