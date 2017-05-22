@@ -1,0 +1,1 @@
+Velocity is speed of data. per minute 400 hrs uploaded to youtube, 2430K likes on instagram, 972K Tinder swipes
