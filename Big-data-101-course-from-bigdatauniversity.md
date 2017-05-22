@@ -1,5 +1,3 @@
-* 5 Vs - volume, variety, veracity, velocity, value
-* Bernard Marr - everything we do nowadays is leaving a digital trace 
 
 * 
 * Variety is diversity of data. text, pictures and film, sound, health data, IOT devices
