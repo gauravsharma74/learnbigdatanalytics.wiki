@@ -1,2 +1,2 @@
 * Big data is a term for data sets that are so large or complex that traditional data processing application software is inadequate to deal with them. Challenges include capture, storage, analysis, data curation, search, sharing, transfer, visualization, querying, updating and information privacy. 
-* As per Bernard Marr, [digital trace] that we are generating in this digital era.
+* As per Bernard Marr, [digital trace](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Digital-Trace) that we are generating in this digital era.
