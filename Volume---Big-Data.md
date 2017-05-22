@@ -1,0 +1,1 @@
+Volume is scale of data. per day we create 2.5 quintillion bytes of data, equal to 10 mn blu ray dvds. 7 bn people worldwide.
