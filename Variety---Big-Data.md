@@ -1,2 +1,5 @@
 Variety is diversity of data. text, pictures and film, sound, health data, IOT devices
 
+Variety is the idea that data comes from different sources, machines, people, processes, both internal and external to organizations. Attributes include the degree of structure and complexity and drivers are mobile technologies, social media,
+wearable technologies, geo technologies, video, and many, many more.
+
