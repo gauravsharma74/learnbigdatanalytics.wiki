@@ -2,7 +2,7 @@ Big data is data that cannot be stored and processed through traditional and con
 
 John Mashey coined the term Big Data
 
-Big data is 3 dimensional:VVV : [Volume](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Volume---Big-Data) Variety Velocity Veracity Variability
+Big data is 3 dimensional:VVV : [Volume](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Volume---Big-Data) Variety [Velocity](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Velocity---Big-Data) Veracity Variability
 
 
 
