@@ -1,1 +1,2 @@
 * [What is Big Data?](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/What-is-Big-Data%3F)
+* [Vs of Big Data](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Vs-of-Big-Data)
