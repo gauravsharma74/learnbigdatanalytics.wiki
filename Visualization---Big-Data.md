@@ -12,3 +12,4 @@ is in displaying temperature on a map by region.
 By using the massive amounts of data collected by sensors
 and satellites in space, viewers can get a quick and easy
 summary of where it's going to be hot or cold.
+![](https://image.ibb.co/gwCZna/visualization.png)
