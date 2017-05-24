@@ -5,3 +5,4 @@
 5. [Variability](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Variability---Big-Data)
 
 ![](https://image.ibb.co/ezzB0v/Capture.png)
+![](https://image.ibb.co/e2OM0v/Capture1.png)
