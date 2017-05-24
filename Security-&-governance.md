@@ -8,12 +8,12 @@ Companies must establish strict controls and privacy
 policies in compliance with the legal framework
 of the geographic region they are in.
 Big data governance requires three things:
-automated integration, that is, easy access to the data
+**automated integration**, that is, easy access to the data
 wherever it resides,
-visual content, that is, easy categorization,
+**visual content**, that is, easy categorization,
 indexing, and discovery within big data
 to optimize its usage,
-agile governance is the definition and execution
+**agile governance** is the definition and execution
 of governance appropriate to the value of the data
 and its intended use.
 Looking at these three things provides businesses
