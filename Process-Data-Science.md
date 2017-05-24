@@ -1,1 +1,1 @@
-![](https://image.ibb.co/dJKatF/skills_modern_data_scientist.png)
+![](https://image.ibb.co/kma9Lv/DS_process.png)
