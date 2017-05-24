@@ -4,4 +4,4 @@
 4. [Veracity](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Veracity---Big-Data)
 5. [Variability](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Variability---Big-Data)
 
-![](https://ibb.co/eVr27a)
+![](https://image.ibb.co/ezzB0v/Capture.png)
