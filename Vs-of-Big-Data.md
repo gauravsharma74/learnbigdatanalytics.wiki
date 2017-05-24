@@ -4,3 +4,4 @@
 4. [Veracity](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Veracity---Big-Data)
 5. [Variability](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Variability---Big-Data)
 
+![](https://www.sas.com/en_us/insights/analytics/big-data-analytics/_jcr_content/socialShareImage.img.png)
