@@ -120,3 +120,4 @@ and thus equally important as machine
 and people-generated data.
 Thank you for taking this lesson.
 Happy learning.
+![](https://image.ibb.co/bLy1YF/bigdatagrowth.png)
