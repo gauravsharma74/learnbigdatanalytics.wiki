@@ -5,9 +5,6 @@
 
 **Use cases**
 
-- [Instructor] Hello, and welcome to Big Data University.
-In this lesson, we will look at some use cases for big data,
-and we will see how big data is adding value in business.
 We'll be looking at big data exploration to find, visualize
 and understand big data to improve business knowledge.
 We will learn the concept of the enhanced 360 degree view,
