@@ -3,3 +3,4 @@
 3. [Velocity](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Velocity---Big-Data) 
 4. [Veracity](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Veracity---Big-Data)
 5. [Variability](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Variability---Big-Data)
+
