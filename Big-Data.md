@@ -4,5 +4,5 @@
 * [Key aspects of Big Data](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Key-Aspects-of-Big-Data)
 * [Sources of Big Data](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Sources---Big-Data)
 * [Skills of Big Data](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Skills---Big-Data)
-* [Technologies]
+* [Technologies](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Technologies-Big-Data)
 
