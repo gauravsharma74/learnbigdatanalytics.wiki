@@ -1,0 +1,1 @@
+* in place updates are not possible in Hadoop, but appends to existing data is supported.
