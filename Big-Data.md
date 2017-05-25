@@ -5,4 +5,4 @@
 * [Sources of Big Data](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Sources---Big-Data)
 * [Skills of Big Data](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Skills---Big-Data)
 * [Technologies](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Technologies-Big-Data)
-
+* [Beyond the hype](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Beyond-the-hype)
