@@ -10,4 +10,4 @@
 * DataNode stores blocks
 * JobTracker manages MapReduce v1 jobs. There is only one of these on the cluster. It schedules the map tasks and reduce tasks on the appropriate task tracker
 * To achieve parallelism for your map and reduce tasks, there are many task trackers in a hadoop cluster
-* 
+* Each TaskTracker spawns JVM to run your map and reduce tasks. It communicates with the job tracker and reads blocks from DataNodes
