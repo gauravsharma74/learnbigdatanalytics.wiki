@@ -6,3 +6,4 @@
 * [Skills of Big Data](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Skills---Big-Data)
 * [Technologies](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Technologies-Big-Data)
 * [Beyond the hype](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Beyond-the-hype)
+* [Big data solutions and the cloud](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Big-data-solutions-and-the-cloud)
