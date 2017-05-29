@@ -3,7 +3,7 @@
 * Network bandwidth between any two nodes in the same rack is greater than bandwidth between two nodes on different racks
 * **HDFS** runs on top of the existing file system and is not **POSIX** compliant
 * It is designed to tolerate high component failure rate by replication of data
-* **Seeks**are generally expensive operations that are useful when they only need to analyze a small subset of your dataset. Since Hadoop is designed to run over your entire dataset, it is best to minimize seeks by using large files. Hadoop is designed for streaming or sequential data access rather than random access. Sequential data access means fewer seeks, since Hadoop only seeks to the beginning of each block and begins reading sequentially from there. Hadoop uses blocks to store a file or parts of a file.
+* **Seeks** are generally expensive operations that are useful when they only need to analyze a small subset of your dataset. Since Hadoop is designed to run over your entire dataset, it is best to minimize seeks by using large files. Hadoop is designed for streaming or sequential data access rather than random access. Sequential data access means fewer seeks, since Hadoop only seeks to the beginning of each block and begins reading sequentially from there. Hadoop uses blocks to store a file or parts of a file.
 * A HADOOP block is a file under the underlying file system. Default is 64MB. Most of the blocks run with 128 MB or larger.
 * Blocks are fixed in size so it is easy to estimate how many blocks can fit on a disk
 * 2 types of nodes: NameNode and DataNode. 
