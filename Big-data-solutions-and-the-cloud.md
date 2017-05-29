@@ -1,0 +1,2 @@
+* They can integrate analytic solutions to the mix to derive valuable information that can combine structured legacy data with new unstructured data.
+* Big data solutions may also be used to derive information from data in motion, for example, IBM has a product called InfoSphere Streams that can be used to quickly determine customer sentiment for a new product based on Facebook or Twitter comments.
