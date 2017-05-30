@@ -17,7 +17,10 @@
 
 ![](https://cloud.githubusercontent.com/assets/28864160/26568237/61141000-451f-11e7-837a-d531c56f4b3c.png)
 
-Hadoop 2.2 architecture
+**Hadoop 2.2 architecture**
 
-* Each new framework will have its own resource manager and scheduler. Thats how YARN got originated. Yet Another Resource Negotiator
+* Each new framework will have its own resource manager and scheduler. Thats how YARN got originated. Yet Another Resource Negotiator. YARN is for generic scheduling and resource management. This way Hadoop can support more than MapReduce.
+
 * There are no task trackers and job tracker
+
+![](https://cloud.githubusercontent.com/assets/28864160/26568886/8a80e04e-4524-11e7-8855-680066217d65.png)
