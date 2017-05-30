@@ -12,5 +12,7 @@ hdfs dfs -cp
 file://sampledata/spark/myfile.txt
 hdfs://rvm.ibm.com:8020/user/spark/myfile.txt
 
+scheme and authority are optional. defualts can be taken from core-site.xml
+
 
 
