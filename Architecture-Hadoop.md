@@ -16,3 +16,8 @@
 * Each TaskTracker spawns JVM to run your map and reduce tasks. It communicates with the job tracker and reads blocks from DataNodes
 
 ![](https://cloud.githubusercontent.com/assets/28864160/26568237/61141000-451f-11e7-837a-d531c56f4b3c.png)
+
+Hadoop 2.2 architecture
+
+* Each new framework will have its own resource manager and scheduler. Thats how YARN got originated. Yet Another Resource Negotiator
+* There are no task trackers and job tracker
