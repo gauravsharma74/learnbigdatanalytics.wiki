@@ -13,4 +13,6 @@
 * To achieve parallelism for your map and reduce tasks, there are many task trackers in a hadoop cluster
 * Each TaskTracker spawns JVM to run your map and reduce tasks. It communicates with the job tracker and reads blocks from DataNodes
 
+https://cloud.githubusercontent.com/assets/28864160/26568188/ef70c13c-451e-11e7-9ccf-5b079e199d73.png
+
 
