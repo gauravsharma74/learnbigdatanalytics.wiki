@@ -1,8 +1,8 @@
-hdfs dfs <command>
+**hdfs dfs <command>**
 
 e.g. hdfs dfs -ls , this shows current directory
 
-scheme://authority/path
+**scheme://authority/path**
 
 scheme for hdfs is hdfs
 scheme for local filesystem is file
