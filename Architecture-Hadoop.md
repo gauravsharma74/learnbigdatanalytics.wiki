@@ -6,12 +6,13 @@
 * **Seeks** are generally expensive operations that are useful when they only need to analyze a small subset of your dataset. Since Hadoop is designed to run over your entire dataset, it is best to minimize seeks by using large files. Hadoop is designed for streaming or sequential data access rather than random access. Sequential data access means fewer seeks, since Hadoop only seeks to the beginning of each block and begins reading sequentially from there. Hadoop uses blocks to store a file or parts of a file.
 * A HADOOP block is a file under the underlying file system. Default is 64MB. Most of the blocks run with 128 MB or larger.
 * Blocks are fixed in size so it is easy to estimate how many blocks can fit on a disk
+* Each block is replicated on multiple nodes
 * 2 types of nodes: NameNode and DataNode. 
-* NameNode stored metadata of all datanodes
+* NameNode stored metadata of all datanodes. NameNode should have as much RAM as possible as it stores entire filesystem metadata in the memory
 * DataNode stores blocks
 * JobTracker manages MapReduce v1 jobs. There is only one of these on the cluster. It schedules the map tasks and reduce tasks on the appropriate task tracker
 * To achieve parallelism for your map and reduce tasks, there are many task trackers in a hadoop cluster
+
 * Each TaskTracker spawns JVM to run your map and reduce tasks. It communicates with the job tracker and reads blocks from DataNodes
 
 ![](https://cloud.githubusercontent.com/assets/28864160/26568237/61141000-451f-11e7-837a-d531c56f4b3c.png)
-
