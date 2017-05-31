@@ -29,4 +29,7 @@
 2. referencing a dataset
 3. transformation from an existing rdd
  
- 
+* dataset from any storage supported by hadoop: hdfs, cassandra, hbase, amazon s3
+* types of files supported: text files, sequence files, hadoop inputformat
+
+
