@@ -10,3 +10,9 @@
 
 ![](https://cloud.githubusercontent.com/assets/28864160/26617361/6aa02e64-45f2-11e7-88cc-86b83ca4d0dd.png)
 
+* Spark core is general purpose system providing scheduling, distributing and monitoring of the applications across the cluster
+
+**Resilient Distributed Dataset**
+
+* Distributed collection of elements that is parallelized across the cluster
+* 2 types of RDD operations: Transformations and Actions
