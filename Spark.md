@@ -16,3 +16,9 @@
 
 * Distributed collection of elements that is parallelized across the cluster
 * 2 types of RDD operations: Transformations and Actions
+* Transformations are those that do not return a value. Nothing is evaluated during the definition of these transformation statements. Spark just creates these Direct Acyclic Graphs, DAG, which will only be evaluated at run time, named as lazy evaluation.
+* Actions return value
+
+https://cloud.githubusercontent.com/assets/28864160/26618840/71515470-45f9-11e7-9d5d-302599b265a5.png
+
+
