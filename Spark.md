@@ -1,1 +1,12 @@
-nn
+* Resilient distributed dataset : Spark's primary data abstraction
+* Scala and Python: Spark shells
+* MapReduce has been helpful but is time consuming for most of the situations. Learning curve is longer to write MapReduce jobs as it takes specific programming skills and knowledge.
+* Spark is fast, easy to use and is for general purpose. Speed comes from in memory computations.
+* Spark runs on Hadoop clusters or Apache Mesos or even as standalone with its own scheduler
+* Spark provides parallel distriuted processing, fault tolerance on commodity hardware, scalability etc.
+* Analyze and model the data to obtain insights using adhoc analysis. Once insights are obtained production data processing application, a web app or some system to act upon those insights
+* Spark parallelizes these apps across clusters while hiding the complexities of distributed systems programming and fault tolerance
+* Engineers can use Spark to monitor, inspect and tune apps
+
+![](https://cloud.githubusercontent.com/assets/28864160/26617361/6aa02e64-45f2-11e7-88cc-86b83ca4d0dd.png)
+
