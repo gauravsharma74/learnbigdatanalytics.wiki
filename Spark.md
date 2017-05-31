@@ -33,3 +33,4 @@
 * types of files supported: text files, sequence files, hadoop inputformat
 
 
+![](https://cloud.githubusercontent.com/assets/28864160/26622798/280353a8-4609-11e7-8ca6-5e89d5e10bc1.png)
