@@ -9,7 +9,7 @@ xcxc
 
 A **storage system **can be one of the following:
 
-HDFS (short for Hadoop Distributed File System) is the storage layer that handles the storing of data, as well as the metadata that is required to complete the computation
+HDFS(short for Hadoop Distributed File System) is the storage layer that handles the storing of data, as well as the metadata that is required to complete the computation
 
 NoSQL stores that can be tabular stores such as HBase or key-value based columnar Cassandra
 A **computation or logic layer** can be one of the following:
