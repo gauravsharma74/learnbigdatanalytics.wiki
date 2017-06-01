@@ -12,3 +12,7 @@ Some of the confusing keywords I am learning through this journey of learning wo
 * SAS
 * Python
 
+Book notes
+
+* [Real time big data analytics by Sumit Shilpi](https://github.com/gauravsharma74/learnbigdatanalytics/wiki/Real-time-big-data-analytics)
+
